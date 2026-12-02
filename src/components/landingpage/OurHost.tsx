@@ -86,15 +86,15 @@ export default function OurHost({ host = HOST }: { host?: Host }) {
         }
     }, []);
 
-    useEffect(() => {
-        const v = videoRef.current;
-        if (!v) return;
-        v.muted = true;
-        v.pause();
-        v.currentTime = 0;
-        hasStartedRef.current = false;
-        if (videoInViewRef.current) applyAudio();
-    }, [host.video, applyAudio]);
+    // useEffect(() => {
+    //     const v = videoRef.current;
+    //     if (!v) return;
+    //     v.muted = true;
+    //     v.pause();
+    //     v.currentTime = 0;
+    //     hasStartedRef.current = false;
+    //     if (videoInViewRef.current) applyAudio();
+    // }, [host.video, applyAudio]);
 
     useEffect(() => {
         const events = ["pointerdown", "keydown", "touchstart"] as const;
@@ -147,7 +147,7 @@ export default function OurHost({ host = HOST }: { host?: Host }) {
                 className="grid items-center gap-8 rounded-[20px] bg-brand-dark p-4 text-white sm:p-5 md:grid-cols-[minmax(0,40%)_1fr] md:gap-8 lg:grid-cols-[minmax(0,32%)_1fr_auto] lg:gap-10 xl:gap-14"
             >
                 <div className={`relative overflow-hidden rounded-[16px] border-2 border-white ${show}`}>
-                    <video
+                    {/* <video
                         ref={videoRef}
                         src={host.video}
                         poster={host.image}
@@ -157,7 +157,7 @@ export default function OurHost({ host = HOST }: { host?: Host }) {
                         preload="auto"
                         aria-label={host.name}
                         className="aspect-[288/212] w-full object-fit"
-                    />
+                    /> */}
 
                     <button
                         type="button"
