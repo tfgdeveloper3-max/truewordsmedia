@@ -70,12 +70,10 @@ export default function LatestPodcast({ episodes = EPISODES }: { episodes?: Epis
                 className={`mx-auto max-w-3xl text-center ${inView ? "animate-fade-up" : "opacity-0"}`}
             >
                 <h2 className="font-heading text-[40px] uppercase leading-none tracking-[0.03em] text-brand-black sm:text-[52px] xl:text-[60px]">
-                    Latest Podcast Episodes
+                    TUNE IN. TURN UP THE VOLUME.
                 </h2>
                 <p className="mt-4 font-body text-[13px] leading-relaxed text-brand-black xl:text-[15px]">
-                    Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem
-                    Ipsum has been the industry&apos;s Library in London is simply dummy text of the
-                    printing and typesetting industry.
+                    Unfiltered conversations, extraordinary people, and stories that deserve more than a passing listen. Find your next favourite conversation right here.
                 </p>
             </div>
 

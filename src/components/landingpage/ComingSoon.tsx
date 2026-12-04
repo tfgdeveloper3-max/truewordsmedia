@@ -53,8 +53,8 @@ const toClock = (d: Date) => {
 };
 
 export default function ComingSoon({
-  start = "2026-11-25T13:00",
-  end = "2026-11-25T15:00",
+  start = "2026-12-18T19:00",
+  end = "2026-12-18T21:00",
   host = "Jhon Smith",
   guest = "Ane Rodnik",
   background = "/images/ComingSoon-BG.png",
@@ -103,16 +103,16 @@ export default function ComingSoon({
         />
 
         <p
-          className={`pl-[0.4em] font-body text-base font-medium uppercase leading-none tracking-[0.4em] md:absolute md:left-1/2 md:top-[7%] md:-translate-x-1/2 md:whitespace-nowrap md:text-[2.1cqw] ${reveal(0)}`}
+          className={`pl-[0.25em] text-center font-body text-base font-medium uppercase leading-snug tracking-[0.25em] md:absolute md:left-1/2 md:top-[7%] md:-translate-x-1/2 md:whitespace-nowrap md:text-[2.1cqw] ${reveal(0)}`}
         >
-          Coming Soon
+          The Mic Is Ready. Are You?
         </p>
 
         <div
-          className={`relative mt-4 flex w-full max-w-[340px] items-center justify-center bg-[url('/images/Heading-bg-strap.png')] bg-[length:100%_100%] bg-center bg-no-repeat py-4 md:absolute md:left-1/2 md:top-[16%] md:mt-0 md:h-[9cqw] md:w-[36cqw] md:max-w-none md:-translate-x-1/2 md:py-0 ${reveal(150)}`}
+          className={`relative mt-4 flex w-full max-w-[360px] items-center justify-center bg-[url('/images/Heading-bg-strap.png')] bg-[length:100%_100%] bg-center bg-no-repeat py-4 md:absolute md:left-1/2 md:top-[16%] md:mt-0 md:h-[9cqw] md:w-[46cqw] md:max-w-none md:-translate-x-1/2 md:py-0 ${reveal(150)}`}
         >
-          <h2 className="font-heading text-[clamp(36px,12vw,52px)] uppercase leading-none tracking-[0.03em] text-brand-brown md:text-[7.3cqw]">
-            Podcast
+          <h2 className="font-heading text-[clamp(32px,10vw,48px)] uppercase leading-none tracking-[0.03em] text-brand-brown md:text-[6cqw]">
+            Coming Soon
           </h2>
         </div>
 
@@ -180,9 +180,8 @@ export default function ComingSoon({
         <img
           src="/images/Comingsoon-Banner-mic.png"
           alt="Studio microphone"
-          className={`relative z-10 mt-6 h-64 w-auto object-contain md:absolute md:bottom-0 md:left-[51%] md:mt-0 md:h-[60%] md:-translate-x-1/2 ${
-            inView ? "animate-fade-up [animation-delay:250ms]" : "opacity-0"
-          }`}
+          className={`relative z-10 mt-6 h-64 w-auto object-contain md:absolute md:bottom-0 md:left-[51%] md:mt-0 md:h-[60%] md:-translate-x-1/2 ${inView ? "animate-fade-up [animation-delay:250ms]" : "opacity-0"
+            }`}
         />
       </div>
     </section>

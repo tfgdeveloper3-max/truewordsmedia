@@ -7,6 +7,7 @@ import { PAGE_GUTTER } from "../Navbar";
 export type Service = {
     title: string;
     description: string;
+    tag?: string;
     format: string;
     duration: string;
     platforms: string[];
@@ -17,42 +18,43 @@ export type Service = {
 
 export const SERVICES: Service[] = [
     {
-        title: "Brand Films",
+        title: "Podcast Productions",
         description:
-            "Client videos that tell your story — from product launches to company profiles, shot and cut to convert.",
+            "From thought-provoking interviews to engaging video podcasts, we bring remarkable people and their stories to the screen.",
+        tag: "Featured",
         format: "16:9",
         duration: "60–180s",
-        platforms: ["YouTube", "Website", "LinkedIn"],
+        platforms: ["Video Podcasts", "Interviews", "Conversations"],
         layout: "wide",
         video: "/videos/Brand-Film.mp4",
     },
     {
-        title: "Reels & Shorts",
+        title: "Book Trailers",
         description:
-            "Scroll-stopping vertical edits with hooks in the first 2 seconds, captions and trending audio.",
+            "Give readers a glimpse into the world between your covers. Make them curious. Make them want to read.",
         format: "9:16",
         duration: "15–60s",
-        platforms: ["Instagram", "TikTok", "Shorts"],
+        platforms: ["Book Teasers", "Promos"],
         layout: "tall",
         video: "/videos/Reel.mp4",
     },
     {
-        title: "Trailers & Teasers",
+        title: "Author Spotlights",
         description:
-            "Cinematic cut-downs that build hype for launches, events, courses and campaigns.",
+            "The world knows your words. Now let's introduce them to the person behind the pages.",
         format: "16:9 · 1:1",
         duration: "30–90s",
-        platforms: ["YouTube", "Meta"],
+        platforms: ["Author Features", "Interviews"],
         layout: "regular",
         video: "/videos/Video-Trailer.mp4",
     },
     {
-        title: "Social Ads",
+        title: "Social Media Content",
         description:
-            "Performance-focused video ads with multiple hooks and cut-downs, ready to test and scale.",
+            "Big conversations deserve more than one moment. We turn podcast highlights, author stories, and book features into scroll-stopping social content.",
         format: "4:5 · 9:16",
         duration: "6–30s",
-        platforms: ["Meta Ads", "TikTok Ads"],
+        platforms: [],
         layout: "regular",
         video: "/videos/Social-Add.mp4",
     },
@@ -233,6 +235,7 @@ function ServiceCard({ service, index, className }: { service: Service; index: n
                 <div className="flex items-baseline gap-2.5">
                     <span className="font-body text-[10px] font-semibold text-brand-gold xl:text-[12px]">
                         {String(index + 1).padStart(2, "0")}
+                        {service.tag && <span className="uppercase tracking-[0.12em]"> / {service.tag}</span>}
                     </span>
                     <h3
                         className={`font-heading text-[18px] uppercase leading-none tracking-[0.03em] text-brand-cream sm:text-[20px] xl:text-[22px] ${layout.title}`}
@@ -245,16 +248,18 @@ function ServiceCard({ service, index, className }: { service: Service; index: n
                 >
                     {service.description}
                 </p>
-                <ul className="flex flex-wrap gap-1.5">
-                    {service.platforms.map((p) => (
-                        <li
-                            key={p}
-                            className="rounded-full border border-brand-cream/25 bg-brand-black/40 px-2 py-0.5 font-body text-[9px] uppercase tracking-[0.08em] text-brand-cream/80 backdrop-blur transition-colors group-hover:border-brand-gold/50 group-hover:text-brand-gold xl:text-[10px]"
-                        >
-                            {p}
-                        </li>
-                    ))}
-                </ul>
+                {service.platforms.length > 0 && (
+                    <ul className="flex flex-wrap gap-1.5">
+                        {service.platforms.map((p) => (
+                            <li
+                                key={p}
+                                className="rounded-full border border-brand-cream/25 bg-brand-black/40 px-2 py-0.5 font-body text-[9px] uppercase tracking-[0.08em] text-brand-cream/80 backdrop-blur transition-colors group-hover:border-brand-gold/50 group-hover:text-brand-gold xl:text-[10px]"
+                            >
+                                {p}
+                            </li>
+                        ))}
+                    </ul>
+                )}
             </div>
 
             <span className="absolute inset-x-0 bottom-0 h-[3px] bg-brand-cream/10">
@@ -264,7 +269,7 @@ function ServiceCard({ service, index, className }: { service: Service; index: n
     );
 }
 
-const PROCESS = ["Concept", "Script", "Shoot", "Edit", "Deliver"];
+const PROCESS = ["Reels", "Shorts", "Social Campaigns"];
 
 export default function WhatWeDo({ services = SERVICES }: { services?: Service[] }) {
     const { ref, inView } = useInView<HTMLDivElement>(0.2);
@@ -284,16 +289,16 @@ export default function WhatWeDo({ services = SERVICES }: { services?: Service[]
                         <div className="flex items-center gap-3">
                             <span className="h-px w-10 bg-brand-gold" />
                             <span className="capetown-font text-[22px] leading-none text-brand-gold sm:text-[26px] xl:text-[30px]">
-                                What We Do
+                                What Goes Beyond the Mic
                             </span>
                         </div>
                         <h2 className="mt-3 font-heading text-[34px] uppercase leading-[0.95] tracking-[0.03em] text-brand-cream sm:text-[42px] lg:text-[48px] xl:text-[56px]">
-                            Visual <span className="text-brand-gold">Marketing</span>
+                            More Than <span className="text-brand-gold">Just Talk.</span>
                         </h2>
                     </div>
                     <p className="max-w-md font-body text-[13px] leading-relaxed text-brand-cream/70 xl:text-[15px]">
-                        We make videos for your brand. Client films, trailers, reels and ads, all built
-                        to stop the scroll and make people watch to the end.
+                        We turn conversations into content, books into buzz, and stories into experiences
+                        worth watching. Here&apos;s how we put great words to work.
                     </p>
                 </div>
 

@@ -14,9 +14,9 @@ type Props = {
 };
 
 const STEPS = [
-    { no: "01", label: "Apply" },
-    { no: "02", label: "Intro Call" },
-    { no: "03", label: "Go Live" },
+    { no: "01", label: "Drop Your Details" },
+    { no: "02", label: "Let's Connect" },
+    { no: "03", label: "Take The Mic" },
 ];
 
 const SHAPES = [
@@ -145,13 +145,13 @@ export default function NextGuest({ images = DEFAULT_IMAGES, onSubmit }: Props) 
                     </span>
 
                     <h2 className="mt-5 font-heading uppercase leading-[0.92] text-brand-black">
-                        <span className="block text-[24px] min-[400px]:text-[28px] sm:text-[34px] lg:text-[32px] xl:text-[40px]">
-                            Got A Story Worth Telling?
+                        <span className="block text-[44px] min-[400px]:text-[52px] sm:text-[68px] lg:text-[64px] xl:text-[84px]">
+                            Let&apos;s Hear
                         </span>
-                        <span className="mt-1 block text-[44px] min-[400px]:text-[52px] sm:text-[68px] lg:text-[64px] xl:text-[84px]">
-                            Take The{" "}
+                        <span className="block text-[44px] min-[400px]:text-[52px] sm:text-[68px] lg:text-[64px] xl:text-[84px]">
+                            About{" "}
                             <span className="relative inline-block text-brand-brown">
-                                Mic.
+                                You.
                                 <svg
                                     viewBox="0 0 120 14"
                                     preserveAspectRatio="none"
@@ -171,9 +171,8 @@ export default function NextGuest({ images = DEFAULT_IMAGES, onSubmit }: Props) 
                     </h2>
 
                     <p className="mt-5 max-w-[560px] font-body text-[14px] leading-relaxed text-brand-black/80 xl:text-[15px]">
-                        We&apos;re always looking for founders, creators and everyday people with stories
-                        that stick. Drop your details and our producers will reach out to plan your
-                        episode.
+                        Got a book, a big idea, an incredible journey, or a perspective worth sharing?
+                        We have a mic waiting.
                     </p>
 
                     <form
@@ -188,8 +187,8 @@ export default function NextGuest({ images = DEFAULT_IMAGES, onSubmit }: Props) 
                             <input
                                 type="text"
                                 name="name"
-                                placeholder="Your name"
-                                aria-label="Your name"
+                                placeholder="Your Name"
+                                aria-label="Your Name"
                                 autoComplete="name"
                                 required
                                 className="w-full min-w-0 bg-transparent font-body text-[14px] text-brand-black outline-none placeholder:text-brand-black/45 sm:text-[13px]"
@@ -204,8 +203,8 @@ export default function NextGuest({ images = DEFAULT_IMAGES, onSubmit }: Props) 
                             <input
                                 type="email"
                                 name="email"
-                                placeholder="Email address"
-                                aria-label="Email address"
+                                placeholder="Email Address"
+                                aria-label="Email Address"
                                 autoComplete="email"
                                 required
                                 className="w-full min-w-0 bg-transparent font-body text-[14px] text-brand-black outline-none placeholder:text-brand-black/45 sm:text-[13px]"

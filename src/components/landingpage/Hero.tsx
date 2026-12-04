@@ -41,24 +41,24 @@ export default function Hero() {
                             <span className="absolute inline-flex h-full w-full rounded-full bg-red-500 opacity-75 motion-safe:animate-ping" />
                             <span className="relative inline-flex h-2 w-2 rounded-full bg-red-500 motion-safe:animate-[rec-blink_1.2s_ease-in-out_infinite]" />
                         </span>
-                        Motion Designer &amp; Creative Technologist
+                        Podcasts &bull; Books &bull; Author Spotlights
                     </span>
 
                     <h1 className="mt-[1.5vh] font-heading font-normal uppercase leading-[0.95] tracking-[0.03em] text-brand-black">
                         <span className="block animate-fade-up text-[14vw] [animation-delay:350ms] sm:text-[12vw] lg:text-[min(8.5vw,13vh)]">
-                            I Bring
+                            Get The
                         </span>
-                        <span className="block animate-fade-up text-[22vw] text-brand-brown [animation-delay:500ms] sm:text-[17vw] lg:text-[min(13.5vw,21vh)]">
-                            Idea To
+                        <span className="block animate-fade-up text-[18vw] text-brand-brown [animation-delay:500ms] sm:text-[14vw] lg:text-[min(11vw,17vh)]">
+                            Spotlight
                         </span>
                         <span className="block animate-fade-up text-[14vw] [animation-delay:650ms] sm:text-[9vw] lg:text-[min(7vw,11.5vh)]">
-                            Life In Motion
+                            You Deserve
                         </span>
                     </h1>
 
                     <p className="mt-[1.5vh] max-w-[34rem] animate-fade-up font-body text-base leading-relaxed text-brand-black/70 [animation-delay:800ms] lg:text-[clamp(14px,2.3vh,20px)] 2xl:max-w-[34rem]">
-                        Let everyone question and understand your product, marketing, and revenue
-                        data.
+                        We put authors behind the mic, books in the spotlight, and extraordinary
+                        stories in front of the world.
                     </p>
 
                     <div className="mt-[2.5vh] flex animate-fade-up flex-wrap items-center gap-8 [animation-delay:950ms]">
@@ -70,7 +70,7 @@ export default function Hero() {
                             }}
                             className="group flex items-center gap-4 rounded-full bg-brand-button py-2.5 pl-6 pr-2.5 font-body text-[13px] font-medium uppercase tracking-wide text-white transition-colors hover:bg-brand-brown 2xl:text-[15px]"
                         >
-                            View My Work
+                            Get Featured
                             <span className="flex h-7 w-7 items-center justify-center rounded-full bg-brand-gold text-brand-black transition-transform duration-300 group-hover:rotate-45">
                                 <ArrowIcon className="h-3.5 w-3.5" />
                             </span>
@@ -84,7 +84,7 @@ export default function Hero() {
                             }}
                             className="group flex items-center gap-2 font-body text-[13px] font-medium uppercase italic tracking-wide text-brand-brown 2xl:text-[15px]"
                         >
-                            Watch Reels
+                            Explore Our Podcast
                             <span className="flex h-5 w-5 items-center justify-center rounded-full border border-brand-brown transition-colors group-hover:bg-brand-brown group-hover:text-white">
                                 <svg viewBox="0 0 24 24" className="ml-0.5 h-2.5 w-2.5" fill="currentColor" aria-hidden="true">
                                     <path d="M6 4l14 8-14 8z" />

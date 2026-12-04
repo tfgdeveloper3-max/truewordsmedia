@@ -2,6 +2,28 @@ import { useInView } from "@/lib/useView";
 import { PAGE_GUTTER } from "../Navbar";
 import { REVIEWS, type Review } from "@/data/reviews";
 
+// Listener quotes for this section. Photos and star ratings still come from
+// @/data/reviews (matched by position); only the name and text are replaced.
+const LISTENER_QUOTES: Pick<Review, "name" | "text">[] = [
+    {
+        name: "Daniel Wilson",
+        text: "Such a refreshing podcast! I love hearing the stories behind the authors and getting introduced to books I might never have discovered otherwise.",
+    },
+    {
+        name: "Emily Carter",
+        text: "It's not just another podcast. The conversations are engaging, the guests are interesting, and every episode leaves you with something to think about.",
+    },
+    {
+        name: "James Anderson",
+        text: "I came for the conversations but stayed for the stories. Absolutely love the concept of bringing authors and their work into the spotlight!",
+    },
+];
+
+const DEFAULT_REVIEWS: Review[] = LISTENER_QUOTES.map((q, i) => ({
+    ...REVIEWS[i % REVIEWS.length],
+    ...q,
+}));
+
 const Stars = ({ rating }: { rating: number }) => (
     <div className="flex gap-0.5 text-brand-star" aria-label={`${rating} out of 5 stars`}>
         {Array.from({ length: 5 }, (_, i) => (
@@ -32,8 +54,8 @@ function ReviewCard({ review, index }: { review: Review; index: number }) {
         <article
             ref={ref}
             className={`flex items-center gap-5 rounded-[16px] border border-brand-black/30 bg-brand-cream p-4 shadow-[0_2px_6px_rgba(28,23,13,0.08)] sm:gap-6 sm:px-5 ${even
-                    ? "flex-row-reverse lg:ml-[16%] lg:w-[84%]"
-                    : "lg:w-[100%]"
+                ? "flex-row-reverse lg:ml-[16%] lg:w-[84%]"
+                : "lg:w-[100%]"
                 } ${animation}`}
         >
             <img
@@ -58,14 +80,14 @@ function ReviewCard({ review, index }: { review: Review; index: number }) {
                     className={`mt-2 font-body leading-snug text-brand-black/60 ${even ? "text-[10px] xl:text-[12px]" : "text-[11px] xl:text-[13px]"
                         }`}
                 >
-                    {review.text}
+                    &ldquo;{review.text}&rdquo;
                 </p>
             </div>
         </article>
     );
 }
 
-export default function Reviews({ reviews = REVIEWS }: { reviews?: Review[] }) {
+export default function Reviews({ reviews = DEFAULT_REVIEWS }: { reviews?: Review[] }) {
     const head = useInView<HTMLDivElement>(0.3);
     const mic = useInView<HTMLDivElement>(0.2);
 
@@ -75,13 +97,15 @@ export default function Reviews({ reviews = REVIEWS }: { reviews?: Review[] }) {
                 ref={head.ref}
                 className={`mx-auto max-w-3xl text-center ${head.inView ? "animate-fade-up" : "opacity-0"}`}
             >
-                <h2 className="font-heading text-[40px] uppercase leading-none tracking-[0.03em] text-brand-black sm:text-[52px] xl:text-[60px]">
-                    What Listeners Are Saying
+                <p className="font-body text-xs font-semibold uppercase tracking-[0.2em] text-brand-brown xl:text-[13px]">
+                    Don&apos;t Just Take Our Word For It
+                </p>
+                <h2 className="mt-2 font-heading text-[40px] uppercase leading-none tracking-[0.03em] text-brand-black sm:text-[52px] xl:text-[60px]">
+                    The Word Is Out!
                 </h2>
                 <p className="mt-3 font-body text-[13px] leading-relaxed text-brand-black xl:text-[15px]">
-                    Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem
-                    Ipsum has been the industry&apos;s standard dummy text ever since 1966, when
-                    designers at Letraset and James Mosley.
+                    Good conversations leave an impression. See what our listeners have to say about
+                    the voices, stories, and ideas they&apos;ve discovered on True Words Podcast.
                 </p>
             </div>
 

@@ -5,25 +5,23 @@ import { scrollToSection } from "@/lib/smoothScroll";
 import { useInView } from "@/lib/useView";
 
 const ABOUT =
-    "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam dictum aliquet accumsan porta lectus ridiculus in mattis. Netus sodales in volutpat ullamcorper amet adipiscing fermentum.";
+    "Where conversations find their voice and great stories find their audience. We bring authors, books, and fascinating people together through the power of podcasts and storytelling.";
 
 const LINK_COLUMNS: { title: string; links: { label: string; href: string }[] }[] = [
     {
-        title: "Company",
+        title: "Quick Links",
         links: [
-            { label: "Lorem Ipsum", href: "#" },
-            { label: "Lorem Ipsum", href: "#" },
-            { label: "Lorem Ipsum", href: "#" },
-            { label: "Lorem Ipsum", href: "#" },
+            { label: "Home", href: "#home" },
+            { label: "Latest Podcast", href: "#latest-podcast" },
+            { label: "Visual Marketing", href: "#visual-marketing" },
         ],
     },
     {
-        title: "Resources",
+        title: "Discover",
         links: [
-            { label: "Lorem Ipsum", href: "#" },
-            { label: "Lorem Ipsum", href: "#" },
-            { label: "Lorem Ipsum", href: "#" },
-            { label: "Lorem Ipsum", href: "#" },
+            { label: "Our Hosts", href: "#our-hosts" },
+            { label: "Reviews", href: "#reviews" },
+            { label: "Upcoming Podcast", href: "#upcoming-podcast" },
         ],
     },
 ];

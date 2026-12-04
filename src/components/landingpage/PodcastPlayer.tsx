@@ -7,10 +7,10 @@ import { PAGE_GUTTER } from "../Navbar";
 
 export const SHOW = {
     title: "True Words Podcast",
-    author: "Rhea Monroe",
+    author: "True Words Media",
     cover: "/images/Podcast-BG.jpg",
     description:
-        "Honest conversations about stories, creativity and the people behind them. New episodes every week.",
+        "Real conversations. Remarkable voices. Stories worth sharing. Bringing authors, ideas, and inspiring people together, one conversation at a time.",
 };
 
 const PLAYER_ID = "spotify-style-player";
@@ -248,18 +248,16 @@ export default function PodcastPlayer({ episodes = EPISODES }: { episodes?: Epis
                         />
                         <div className="min-w-0">
                             <p className="font-body text-xs font-semibold uppercase tracking-[0.2em] text-white/80">
-                                Podcast
+                                The Official Podcast
                             </p>
                             <h2 className="mt-2 font-heading text-[44px] uppercase leading-[0.95] tracking-[0.03em] sm:text-[64px] lg:text-[88px]">
                                 {SHOW.title}
                             </h2>
                             <p className="mt-3 max-w-xl font-body text-sm text-white/75">{SHOW.description}</p>
                             <p className="mt-3 font-body text-sm font-semibold">
+                                <span className="font-normal text-white/70">By </span>
                                 {SHOW.author}
-                                <span className="font-normal text-white/70">
-                                    {" "}
-                                    • {episodes.length} episode{episodes.length === 1 ? "" : "s"}
-                                </span>
+                                <span className="font-normal text-white/70"> · Podcast</span>
                             </p>
                         </div>
                     </div>
@@ -277,11 +275,11 @@ export default function PodcastPlayer({ episodes = EPISODES }: { episodes?: Epis
                             type="button"
                             onClick={() => setFollowing((f) => !f)}
                             className={`rounded-full border px-5 py-1.5 font-body text-xs font-semibold uppercase tracking-wider transition-colors ${following
-                                    ? "border-brand-gold text-brand-gold"
-                                    : "border-white/60 text-white hover:border-white"
+                                ? "border-brand-gold text-brand-gold"
+                                : "border-white/60 text-white hover:border-white"
                                 }`}
                         >
-                            {following ? "Following" : "Follow"}
+                            {following ? "Following" : "+ Follow"}
                         </button>
                         <button
                             type="button"
